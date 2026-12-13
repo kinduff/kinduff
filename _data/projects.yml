@@ -2,6 +2,34 @@
   emoji: 😴
   url: https://usesiesta.com
   description: Private AI from the Macs you already own. Turns idle company Macs into one OpenAI-compatible endpoint.
+- title: mdreader
+  emoji: 📖
+  url: https://github.com/lasagnapizza/mdreader
+  description: A Markdown viewer for GNOME. Not an editor. You open a .md, you read it.
+- title: den
+  emoji: 🦊
+  url: https://github.com/kinduff/den
+  description: A project and session picker for Claude Code.
+- title: slack-cdp
+  emoji: 💬
+  url: https://github.com/kinduff/slack-cdp
+  description: Script Slack as yourself through the desktop app's own session over Chrome DevTools Protocol. Library, CLI and MCP server.
+- title: Quotes API
+  emoji: 💭
+  url: https://quotes.lasagna.pizza
+  description: Minimal, fast, no-auth quotes API.
+- title: journal-cli
+  emoji: 📓
+  url: https://github.com/lasagnapizza/journal-cli
+  description: Interstitial journaling in the terminal.
+- title: lazystash
+  emoji: 📦
+  url: https://github.com/lasagnapizza/lazystash
+  description: "A TUI for managing Git stashes, inspired by the lazy* family of tools."
+- title: arch-mirror-sync
+  emoji: 🪞
+  url: https://github.com/lasagnapizza/arch-mirror-sync
+  description: Self-hosted Arch Linux mirror with automatic syncing via rsync using Docker and Docker Compose.
 - title: Ollama Mock
   emoji: 🎭
   url: https://ollama-mock.kinduff.com
