@@ -38,7 +38,7 @@ ERB viene por default en Ruby, por lo que no es necesario agregarlo.
 
 Por otro lado, dentro de la aplicación tenemos 3 modelos: usuarios, skills y skills de usuario, que conecta al usuario con varios skills.
 
-![Diagrama de modelos en Rails](/assets/images/posts/benchmark_diagram.png)
+![Diagrama de modelos en Rails](/assets/images/posts/benchmark_diagram.png){: .diagram}
 _Diagrama de modelos en Rails_
 
 Para rellenar esta data utilicé la gema [`ffaker`](https://github.com/ffaker/ffaker).
@@ -119,7 +119,7 @@ end
 
 Dándonos como resultado la siguiente anidación de parciales en cada vista de cada tipo de engine.
 
-![Diagrama de vistas en Rails](/assets/images/posts/benchmark_views.png)
+![Diagrama de vistas en Rails](/assets/images/posts/benchmark_views.png){: .diagram}
 _Diagrama de vistas en Rails_
 
 ## ¿Con qué haremos benchmark?
