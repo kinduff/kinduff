@@ -152,6 +152,13 @@ img {
     margin: 0 .05em 0 .1em;
     vertical-align: -0.1em;
   }
+
+  // Transparent line drawings with black ink: flip lightness, keep hues.
+  &.diagram {
+    @media (prefers-color-scheme: dark) {
+      filter: invert(0.93) hue-rotate(180deg);
+    }
+  }
 }
 
 video {
