@@ -18,6 +18,11 @@ title: Guestbook
     <textarea name="body" id="body"></textarea></label>
   </p>
 
+  <div aria-hidden="true" style="position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden;">
+    <label for="website">Leave this empty</label>
+    <input type="text" name="website" id="website" tabindex="-1" autocomplete="off">
+  </div>
+
   <p>
     <input type="submit" value="Send" />
   </p>
