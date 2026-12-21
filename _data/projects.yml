@@ -2,6 +2,10 @@
   emoji: 😴
   url: https://usesiesta.com
   description: Private AI from the Macs you already own. Turns idle company Macs into one OpenAI-compatible endpoint.
+- title: Tangle Browser
+  emoji: 🧵
+  url: https://tangle.lasagna.pizza
+  description: The browser that knows how you got here. Every page is a card on a canvas. Written in Rust.
 - title: mdreader
   emoji: 📖
   url: https://github.com/lasagnapizza/mdreader
